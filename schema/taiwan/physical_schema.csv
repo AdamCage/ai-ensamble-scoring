@@ -1,0 +1,26 @@
+uci_name,physical_column,uci_role,uci_type,unit,month,used_as_input
+ID,ID,ID,Integer,,,False
+X1,LIMIT_BAL,Feature,Integer,NTD,,True
+X2,SEX,Feature,Integer,,,False
+X3,EDUCATION,Feature,Integer,,,False
+X4,MARRIAGE,Feature,Integer,,,False
+X5,AGE,Feature,Integer,years,,False
+X6,PAY_0,Feature,Integer,status code,2005-09,True
+X7,PAY_2,Feature,Integer,status code,2005-08,True
+X8,PAY_3,Feature,Integer,status code,2005-07,True
+X9,PAY_4,Feature,Integer,status code,2005-06,True
+X10,PAY_5,Feature,Integer,status code,2005-05,True
+X11,PAY_6,Feature,Integer,status code,2005-04,True
+X12,BILL_AMT1,Feature,Integer,NTD,2005-09,True
+X13,BILL_AMT2,Feature,Integer,NTD,2005-08,True
+X14,BILL_AMT3,Feature,Integer,NTD,2005-07,True
+X15,BILL_AMT4,Feature,Integer,NTD,2005-06,True
+X16,BILL_AMT5,Feature,Integer,NTD,2005-05,True
+X17,BILL_AMT6,Feature,Integer,NTD,2005-04,True
+X18,PAY_AMT1,Feature,Integer,NTD,2005-09,True
+X19,PAY_AMT2,Feature,Integer,NTD,2005-08,True
+X20,PAY_AMT3,Feature,Integer,NTD,2005-07,True
+X21,PAY_AMT4,Feature,Integer,NTD,2005-06,True
+X22,PAY_AMT5,Feature,Integer,NTD,2005-05,True
+X23,PAY_AMT6,Feature,Integer,NTD,2005-04,True
+Y,default payment next month,Target,Binary,,,False

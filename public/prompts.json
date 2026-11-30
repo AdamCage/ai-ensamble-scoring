@@ -1,0 +1,282 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "route": "deepinfra",
+  "temperature": 0.7,
+  "repeats": 4,
+  "fields": [
+    "LIMIT_BAL",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "AGE",
+    "EDUCATION",
+    "MARRIAGE",
+    "SEX",
+    "delay_latest",
+    "delay_max_6m",
+    "delay_mean_6m",
+    "delay_count_6m",
+    "delay_2plus_count_6m",
+    "delay_count_delta_3m",
+    "delay_max_delta_3m",
+    "delay_recency_6m",
+    "delay_current_streak",
+    "delay_longest_streak_6m",
+    "delay_severity_acceleration",
+    "delay_cures_5t",
+    "status_minus2_count_6m",
+    "status_zero_count_6m",
+    "util_sep",
+    "util_aug",
+    "util_jul",
+    "util_jun",
+    "util_may",
+    "util_apr",
+    "util_mean_6m",
+    "util_peak_6m",
+    "util_sd_6m",
+    "util_change_3m",
+    "util_slope_6m",
+    "util_overlimit_count_6m",
+    "util_overlimit_excess_6m",
+    "util_monthly_jump_max",
+    "util_drawdown_max",
+    "util_credit_balance_count_6m",
+    "util_net_mean_6m",
+    "util_latest_to_peak",
+    "coverage_sep",
+    "coverage_aug",
+    "coverage_jul",
+    "coverage_jun",
+    "coverage_may",
+    "coverage_pooled_5m",
+    "coverage_pooled_recent_3m",
+    "coverage_change_3v2",
+    "coverage_median_5m",
+    "coverage_min_5m",
+    "coverage_sd_5m",
+    "coverage_full_count_5m",
+    "coverage_zero_count_5m",
+    "coverage_positive_bill_count_5m",
+    "coverage_shortfall_limit_5m",
+    "payment_effort_mean_6m",
+    "payment_effort_change_3m",
+    "payment_effort_sd_6m",
+    "payment_zero_count_6m",
+    "util_vs_prior3_median_sep",
+    "util_vs_prior3_median_aug",
+    "util_vs_prior3_median_jul",
+    "payment_vs_prior3_median_sep",
+    "payment_vs_prior3_median_aug",
+    "payment_vs_prior3_median_jul",
+    "util_above_prior3_count_3m",
+    "payment_below_prior3_count_3m",
+    "util_vs_prior3_median_mean_3m",
+    "payment_vs_prior3_median_mean_3m"
+  ],
+  "payload_templates": {
+    "probability": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Assess next-month payment default for this single existing credit-card account.\nUse only the individual's observed application fields and six months of their own\ncard history. Ground the assessment in observed payment status, balances, credit\nlimit and payments. Age, sex and family status must not substitute for individual\nfinancial evidence or be the basis for stereotyped conclusions. Use no other\ncustomers, external information, examples, portfolio frequencies or market history.\nLIMIT_BAL is the account credit limit. BILL_AMT1 through BILL_AMT6 are monthly\nbills from latest to oldest, and PAY_AMT1 through PAY_AMT6 are monthly payments\nin the same order. Amounts use a common unit. A negative bill is a credit balance.\nPAY_0 then PAY_2 through PAY_6 describe monthly payment status from latest to\noldest. Code -1 means paid on time, 1..8 mean that many months late, and 9 means\nat least nine months late. Codes -2 and 0 are undocumented. AGE is in years.\nSEX uses 1 male and 2 female. EDUCATION uses 1 graduate school, 2 university,\n3 high school and 4 other. MARRIAGE uses 1 married, 2 single and 3 other.\nMissing values and other demographic codes are unknown.\nDerived delay features use recorded positive delays, with zero meaning no\nrecorded positive delay and recency 6 indicating none in the six-month window.\nDerived utilization is bill divided by credit limit, clipped below at zero\nunless marked net. Coverage uses payment divided by the preceding positive\nbill. Payment effort is payment divided by limit. Ratios are fractions.\nDerived features summarize the same facts, so avoid double-counting.\n\nEstimate the probability of default next month. Return a JSON object with the sole key value and a numeric probability between 0 and 1 inclusive."
+        },
+        {
+          "role": "user",
+          "content": ""
+        }
+      ],
+      "max_tokens": 128,
+      "stream": false,
+      "reasoning": {
+        "enabled": false
+      },
+      "temperature": 0.7,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "risk_assessment",
+          "strict": true,
+          "schema": {
+            "type": "object",
+            "required": [
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          }
+        }
+      },
+      "provider": {
+        "only": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    },
+    "binary": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Assess next-month payment default for this single existing credit-card account.\nUse only the individual's observed application fields and six months of their own\ncard history. Ground the assessment in observed payment status, balances, credit\nlimit and payments. Age, sex and family status must not substitute for individual\nfinancial evidence or be the basis for stereotyped conclusions. Use no other\ncustomers, external information, examples, portfolio frequencies or market history.\nLIMIT_BAL is the account credit limit. BILL_AMT1 through BILL_AMT6 are monthly\nbills from latest to oldest, and PAY_AMT1 through PAY_AMT6 are monthly payments\nin the same order. Amounts use a common unit. A negative bill is a credit balance.\nPAY_0 then PAY_2 through PAY_6 describe monthly payment status from latest to\noldest. Code -1 means paid on time, 1..8 mean that many months late, and 9 means\nat least nine months late. Codes -2 and 0 are undocumented. AGE is in years.\nSEX uses 1 male and 2 female. EDUCATION uses 1 graduate school, 2 university,\n3 high school and 4 other. MARRIAGE uses 1 married, 2 single and 3 other.\nMissing values and other demographic codes are unknown.\nDerived delay features use recorded positive delays, with zero meaning no\nrecorded positive delay and recency 6 indicating none in the six-month window.\nDerived utilization is bill divided by credit limit, clipped below at zero\nunless marked net. Coverage uses payment divided by the preceding positive\nbill. Payment effort is payment divided by limit. Ratios are fractions.\nDerived features summarize the same facts, so avoid double-counting.\n\nPredict the class directly. Return a JSON object with the sole key value and an integer class. 1 means predicted default next month and 0 means predicted no default next month."
+        },
+        {
+          "role": "user",
+          "content": ""
+        }
+      ],
+      "max_tokens": 128,
+      "stream": false,
+      "reasoning": {
+        "enabled": false
+      },
+      "temperature": 0.7,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "risk_assessment",
+          "strict": true,
+          "schema": {
+            "type": "object",
+            "required": [
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 1
+              }
+            }
+          }
+        }
+      },
+      "provider": {
+        "only": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    },
+    "ordinal5": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Assess next-month payment default for this single existing credit-card account.\nUse only the individual's observed application fields and six months of their own\ncard history. Ground the assessment in observed payment status, balances, credit\nlimit and payments. Age, sex and family status must not substitute for individual\nfinancial evidence or be the basis for stereotyped conclusions. Use no other\ncustomers, external information, examples, portfolio frequencies or market history.\nLIMIT_BAL is the account credit limit. BILL_AMT1 through BILL_AMT6 are monthly\nbills from latest to oldest, and PAY_AMT1 through PAY_AMT6 are monthly payments\nin the same order. Amounts use a common unit. A negative bill is a credit balance.\nPAY_0 then PAY_2 through PAY_6 describe monthly payment status from latest to\noldest. Code -1 means paid on time, 1..8 mean that many months late, and 9 means\nat least nine months late. Codes -2 and 0 are undocumented. AGE is in years.\nSEX uses 1 male and 2 female. EDUCATION uses 1 graduate school, 2 university,\n3 high school and 4 other. MARRIAGE uses 1 married, 2 single and 3 other.\nMissing values and other demographic codes are unknown.\nDerived delay features use recorded positive delays, with zero meaning no\nrecorded positive delay and recency 6 indicating none in the six-month window.\nDerived utilization is bill divided by credit limit, clipped below at zero\nunless marked net. Coverage uses payment divided by the preceding positive\nbill. Payment effort is payment divided by limit. Ratios are fractions.\nDerived features summarize the same facts, so avoid double-counting.\n\nAssign one ordered risk category. Return a JSON object with the sole key value and an integer between 1 and 5 inclusive. 1 means lowest risk and 5 means highest risk."
+        },
+        {
+          "role": "user",
+          "content": ""
+        }
+      ],
+      "max_tokens": 128,
+      "stream": false,
+      "reasoning": {
+        "enabled": false
+      },
+      "temperature": 0.7,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "risk_assessment",
+          "strict": true,
+          "schema": {
+            "type": "object",
+            "required": [
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 5
+              }
+            }
+          }
+        }
+      },
+      "provider": {
+        "only": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    },
+    "ordinal10": {
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Assess next-month payment default for this single existing credit-card account.\nUse only the individual's observed application fields and six months of their own\ncard history. Ground the assessment in observed payment status, balances, credit\nlimit and payments. Age, sex and family status must not substitute for individual\nfinancial evidence or be the basis for stereotyped conclusions. Use no other\ncustomers, external information, examples, portfolio frequencies or market history.\nLIMIT_BAL is the account credit limit. BILL_AMT1 through BILL_AMT6 are monthly\nbills from latest to oldest, and PAY_AMT1 through PAY_AMT6 are monthly payments\nin the same order. Amounts use a common unit. A negative bill is a credit balance.\nPAY_0 then PAY_2 through PAY_6 describe monthly payment status from latest to\noldest. Code -1 means paid on time, 1..8 mean that many months late, and 9 means\nat least nine months late. Codes -2 and 0 are undocumented. AGE is in years.\nSEX uses 1 male and 2 female. EDUCATION uses 1 graduate school, 2 university,\n3 high school and 4 other. MARRIAGE uses 1 married, 2 single and 3 other.\nMissing values and other demographic codes are unknown.\nDerived delay features use recorded positive delays, with zero meaning no\nrecorded positive delay and recency 6 indicating none in the six-month window.\nDerived utilization is bill divided by credit limit, clipped below at zero\nunless marked net. Coverage uses payment divided by the preceding positive\nbill. Payment effort is payment divided by limit. Ratios are fractions.\nDerived features summarize the same facts, so avoid double-counting.\n\nAssign one ordered risk category. Return a JSON object with the sole key value and an integer between 1 and 10 inclusive. 1 means lowest risk and 10 means highest risk."
+        },
+        {
+          "role": "user",
+          "content": ""
+        }
+      ],
+      "max_tokens": 128,
+      "stream": false,
+      "reasoning": {
+        "enabled": false
+      },
+      "temperature": 0.7,
+      "response_format": {
+        "type": "json_schema",
+        "json_schema": {
+          "name": "risk_assessment",
+          "strict": true,
+          "schema": {
+            "type": "object",
+            "required": [
+              "value"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "value": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 10
+              }
+            }
+          }
+        }
+      },
+      "provider": {
+        "only": [
+          "deepinfra"
+        ],
+        "allow_fallbacks": false,
+        "require_parameters": true
+      }
+    }
+  }
+}

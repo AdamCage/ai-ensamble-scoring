@@ -1,0 +1,16 @@
+.env
+.env.*
+.venv/
+__pycache__/
+data/
+results/
+conversation.md
+private_*
+*.sqlite3*
+*.log
+*.lock
+*.zip
+*.reply.json
+*.receipt.json
+*.reservation.json
+*.payload.json
