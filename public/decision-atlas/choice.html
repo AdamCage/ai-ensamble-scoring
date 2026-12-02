@@ -1,0 +1,9 @@
+<div class="controls" aria-label="Настройки сравнения">
+    <label>Модель A<select id="model-a"></select></label>
+    <label>Модель B<select id="model-b"></select></label>
+    <label>Срез ранжирования<select id="rank-slice"></select></label>
+    <label>Квота проверки<select id="quota"><option value="5">5 %</option><option value="10" selected>10 %</option><option value="20">20 %</option></select></label>
+</div>
+<div id="comparison" aria-live="polite"></div>
+<p id="comparison-overlap"></p>
+<p class="reading-note">Δ = A − B. Для Raw LL указаны собственные или общие валидные прогнозы без подстановки. Расходы учитывают внешние запросы. Покрытие считается до экспертной подстановки.</p>

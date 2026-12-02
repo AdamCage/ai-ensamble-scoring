@@ -1,0 +1,34 @@
+{
+  "study": "Taiwan UCI 350, December 2026 decision-model benchmark",
+  "calibration_n": 1000,
+  "test_n": 1000,
+  "target": "default payment next month",
+  "external_models_as_returned": {
+    "bison": "baseten/bison-1-20261120",
+    "deepseek": "deepseek/deepseek-v4.1-flash-1017",
+    "drex": "nace-ai/drex-max-finance",
+    "liquid": "liquid/d1.3-ultra-20261130"
+  },
+  "local": {
+    "model_revision": "f346b4fbeaa3ab73e7e0a25bdb15e0c79acceb4a",
+    "llama_source_commit": "4c92c5bfb7cab395af9fc0fe0939e34ae5083345",
+    "gpu_driver": "NVIDIA GeForce RTX 4080 SUPER, 610.88",
+    "model_sha256": "ed5ec9400a2f3f1a9e67d9e9a24b775a3ced154523509cc7c700ec9ce7354129",
+    "device_vram_mib": 16376,
+    "peak_device_used_mib_while_healthy": 12148,
+    "valid_rows": 2000,
+    "median_latency_ms": 314.35799999999995
+  },
+  "external_attempts_on_cards": 8000,
+  "synthetic_external_attempts": 4,
+  "series_upper_including_reserves_rub": 107.737676,
+  "project_upper_including_reserves_rub": 1072.399217,
+  "source": "https://doi.org/10.24432/C55S3H",
+  "cohort_sha256": "a7cd258adfb6ebff8a758cbeec3dc4639d1e19b166adcbfa1c300feb2118c6ca",
+  "protocol_lock_sha256": "ded35e280d9119aec3193fb7e7fbd1688f233b114b8d2080e0dd4d21386ea48d",
+  "forecast_freeze_sha256": "e854407fcefa60103768e2ce493eac72c9571bb5bcdf2e6e3bafcb40a9707968",
+  "test_release_sha256": "e944c945d2eae5b1d939cbb1e8d2bbbe127234b0ef74a8b124e3f2dbeb01983d",
+  "independent_results_accepted": true,
+  "public_predictions_sha256": "3c1e03939d78c866455c8c980a263cdb4efe1ad410902430986f18c6103741c4",
+  "independent_replay_sha256": "a5d80794f7320c975dd8246e0a4cf6e5dfdc9dab52d1e02f3c301ce56e7c6d46"
+}

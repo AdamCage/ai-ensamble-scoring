@@ -1,0 +1,11 @@
+<div class="controls" aria-label="Настройки графика">
+    <label>Модель<select id="cal-model"></select></label>
+    <label>Срез валидных прогнозов<select id="cal-slice"></select></label>
+    <label>История калибровки<select id="cal-n"></select></label>
+</div>
+<figure class="reliability">
+    <div id="reliability-chart"></div>
+    <figcaption><span>Точки — интервалы прогноза. Вертикальные линии — 95 % ДИ Уилсона.</span>
+        <button id="download-reliability" type="button">Скачать SVG</button></figcaption>
+</figure>
+<div id="calibration-data" aria-live="polite"></div>

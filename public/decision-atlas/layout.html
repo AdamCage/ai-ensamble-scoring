@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Атлас выбора модели · Тайвань</title>
+    <link rel="stylesheet" href="atlas.css">
+    <script type="application/json" id="atlas-data">{{DATA}}</script>
+    <script src="atlas.js" defer></script>
+</head>
+<body>
+    <a class="skip" href="#main">К содержанию</a>
+    <header class="masthead">
+        <div class="wrap">
+            <h1>Атлас выбора модели</h1>
+            {{CONTEXT}}
+        </div>
+    </header>
+    <div class="wrap shell">
+        <aside>
+            <nav aria-label="Разделы">
+                <a href="#choice">Выбор модели</a>
+                <a href="#find">Кого находит</a>
+                <a href="#calibration">Калибровка</a>
+                <a href="#evidence">Доказательства</a>
+            </nav>
+            {{SERIES}}
+        </aside>
+        <main id="main">
+            {{SECTIONS}}
+            <section id="evidence" aria-labelledby="evidence-title">
+                <h2 id="evidence-title">Доказательства</h2>
+                <div class="references">
+                    <a href="../../results/taiwan/atlas/catalog.html"><strong>Полный каталог</strong><span>{{FIGURES}} графиков →</span></a>
+                    <a href="../../results/taiwan/atlas/metrics_by_split.html"><strong>Метрики по выборкам</strong><span>Открыть →</span></a>
+                </div>
+                {{FILES}}
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "drex": {
+    "prices": {
+      "prompt": "0.000006477237",
+      "completion": "0.0",
+      "input_cache_read": "0.000006477237"
+    },
+    "provider": "DeepInfra",
+    "hold": 53062
+  },
+  "liquid": {
+    "prices": {
+      "prompt": "0.0000045340659",
+      "completion": "0.0"
+    },
+    "provider": "Liquid",
+    "hold": 37144
+  },
+  "bison": {
+    "prices": {
+      "prompt": "0.000010795395",
+      "completion": "0.0"
+    },
+    "provider": "BaseTen",
+    "hold": 88436
+  },
+  "deepseek": {
+    "prices": {
+      "prompt": "0.00001163743581",
+      "completion": "0.00003491230743",
+      "input_cache_read": "3.491230743E-7"
+    },
+    "provider": "DeepInfra",
+    "hold": 99803
+  }
+}
