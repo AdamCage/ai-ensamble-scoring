@@ -1,0 +1,154 @@
+{
+  "chapters": [
+    {
+      "anchor_fraction": 0.9710144927536232,
+      "duration_sec": 31.52,
+      "first_word_sec": 0.0,
+      "id": "01_intro",
+      "last_word_sec": 31.39,
+      "needs_review": false,
+      "raw_sha256": "001223624cc664d3455f161ab0cb2114eb4a7a312dfec69b5b6272b7b84fc965",
+      "samples": 1512960,
+      "unmatched_words": [
+        "—",
+        "—"
+      ]
+    },
+    {
+      "anchor_fraction": 0.9367088607594937,
+      "duration_sec": 37.68,
+      "first_word_sec": 0.0,
+      "id": "02_pair",
+      "last_word_sec": 37.57,
+      "needs_review": false,
+      "raw_sha256": "830d779ca856f788b16d9456ff60d85fcea1ac39d303d7f6ee545dab312b2423",
+      "samples": 1808640,
+      "unmatched_words": [
+        "—",
+        "—",
+        "эр-оу-си",
+        "кривой.",
+        "—"
+      ]
+    },
+    {
+      "anchor_fraction": 0.8279569892473119,
+      "duration_sec": 48.16,
+      "first_word_sec": 0.0,
+      "id": "03_calibration",
+      "last_word_sec": 47.89,
+      "needs_review": false,
+      "raw_sha256": "ed66f42b7f86a5355aff0df42939a9c0c0ecc9f6ff90d61851642f67a3593d89",
+      "samples": 2311680,
+      "unmatched_words": [
+        "—",
+        "Ти-Десижн",
+        "ста",
+        "исходах.",
+        "нуля",
+        "целых",
+        "семисот",
+        "восьмидесяти",
+        "четырёх",
+        "тысячных",
+        "нуля",
+        "целых",
+        "пятисот",
+        "сорока",
+        "пяти",
+        "тысячных."
+      ]
+    },
+    {
+      "anchor_fraction": 0.9058823529411765,
+      "duration_sec": 40.64,
+      "first_word_sec": 0.0,
+      "id": "04_curve",
+      "last_word_sec": 40.42,
+      "needs_review": false,
+      "raw_sha256": "49ecf70ed79edaead7d3cdb784372ace92e0b72f505fdecb269a619790cefa1b",
+      "samples": 1950720,
+      "unmatched_words": [
+        "двадцать",
+        "пять",
+        "ста",
+        "двухстах",
+        "пятидесяти",
+        "метках",
+        "пятистах",
+        "—"
+      ]
+    },
+    {
+      "anchor_fraction": 0.9324324324324325,
+      "duration_sec": 38.96,
+      "first_word_sec": 0.0,
+      "id": "05_germany",
+      "last_word_sec": 38.8,
+      "needs_review": false,
+      "raw_sha256": "f7c65eb4ce718fcf76fc155c38515f33d67f953b92329c5f8faf3af8c394a269",
+      "samples": 1870080,
+      "unmatched_words": [
+        "—",
+        "Таб-Ай-Си-Эл",
+        "двадцать",
+        "шесть",
+        "тысячных."
+      ]
+    },
+    {
+      "anchor_fraction": 0.9090909090909091,
+      "duration_sec": 39.92,
+      "first_word_sec": 0.0,
+      "id": "06_term",
+      "last_word_sec": 39.79,
+      "needs_review": false,
+      "raw_sha256": "82c880b2cc6383e5b727ca1fe8fc3385b9ae6572cd179c0e73e142cef299fdad",
+      "samples": 1916160,
+      "unmatched_words": [
+        "тысячу",
+        "тринадцать",
+        "девяносто",
+        "одна",
+        "—",
+        "семидесяти",
+        "трёх"
+      ]
+    },
+    {
+      "anchor_fraction": 0.9213483146067416,
+      "duration_sec": 47.6,
+      "first_word_sec": 0.04,
+      "id": "07_replication",
+      "last_word_sec": 47.42,
+      "needs_review": false,
+      "raw_sha256": "7a449bee8e89a922b58c2c00676e91f2154877b43fbae24b3af36f2d9c6eca41",
+      "samples": 2284800,
+      "unmatched_words": [
+        "семи",
+        "тысяч",
+        "три",
+        "девяносто",
+        "три",
+        "девятнадцать",
+        "тысячных."
+      ]
+    },
+    {
+      "anchor_fraction": 0.9710144927536232,
+      "duration_sec": 31.44,
+      "first_word_sec": 0.0,
+      "id": "08_outro",
+      "last_word_sec": 31.31,
+      "needs_review": false,
+      "raw_sha256": "bc4cde19e74337fb4a7c222da414133fd29b3edff05fd6fac433c18497abd2c8",
+      "samples": 1509120,
+      "unmatched_words": [
+        "сто",
+        "событие,"
+      ]
+    }
+  ],
+  "cue_count": 91,
+  "script_sha256": "b48f21f5b7515e14481653e45be688e15453dbe3e7783d5c36620f0b8d00d4f7"
+}

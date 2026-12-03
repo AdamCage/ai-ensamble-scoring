@@ -1,0 +1,22 @@
+{
+  "booked_upper_rub": "1.269",
+  "catalog_estimate_rub": "1.2177366864",
+  "epoch": 1796326147.973566,
+  "generation_id": "rai-tts-1796326148-JfLC875iOqJF8eAz6GHB",
+  "id": "sample",
+  "media_type": "audio/mpeg",
+  "provider_duration_sec": 9.52,
+  "request": {
+    "input": "Сможет ли модель оценить кредитный риск без истории на новом рынке? На Тайване мы сравнили ранжирование, калибровку и эффект локальных меток.",
+    "model": "elevenlabs/eleven-v4",
+    "response_format": "mp3",
+    "voice": "daniel"
+  },
+  "request_id": null,
+  "request_sha256": "08d21a0f050fd0924c19b4e539f16d5710e72d013314da9e4d181343ca7207b5",
+  "response_sha256": "c5464a4a471a373a9cfe11a123fdcaf446f3c8a157a98775d135444c58e5b33a",
+  "stage": "tts",
+  "state": "saved",
+  "status": 200,
+  "units": 141
+}

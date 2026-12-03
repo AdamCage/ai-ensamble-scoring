@@ -1,0 +1,40 @@
+{
+  "mechanical_verdict": "pass",
+  "checks": {
+    "audio_stream_exists": true,
+    "positive_duration": true,
+    "full_decode": true,
+    "not_storyboard": true,
+    "dimensions": true,
+    "fps": true,
+    "frame_count": true,
+    "duration": true,
+    "chapters": true,
+    "loudness": true,
+    "true_peak": true
+  },
+  "measurements": {
+    "sha256": "5926e23b7126accbac94c3f64b70e38679e9324124d734cbf3adb21eafa5d55e",
+    "bytes": 21212065,
+    "duration_seconds": 326.476,
+    "width": 1920,
+    "height": 1080,
+    "fps": "30/1",
+    "loudness": {
+      "input_i": "-16.06",
+      "input_tp": "-1.31",
+      "input_lra": "2.50",
+      "input_thresh": "-26.61",
+      "output_i": "-15.99",
+      "output_tp": "-1.50",
+      "output_lra": "2.50",
+      "output_thresh": "-26.52",
+      "normalization_type": "dynamic",
+      "target_offset": "-0.01"
+    },
+    "snapshots": 8
+  },
+  "scientific_entailment": "requires_source_reading",
+  "visual_reading": "requires_inspection_of_frames_and_motion",
+  "listening_review": "not_performed_by_script"
+}

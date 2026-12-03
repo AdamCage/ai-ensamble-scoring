@@ -1,0 +1,152 @@
+{
+  "attempt_count": 18,
+  "attempts": [
+    {
+      "catalog_estimate_rub": "0.287880898180928",
+      "generation_id": "rai-stt-1796326193-httH7orWbHbKNkdqyfmh",
+      "id": "01_intro",
+      "provider_total_cost_rub": "0.2835626847082141",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.341858566589852",
+      "generation_id": "rai-stt-1796326196-ldmQeCZujlppz4xhP5yY",
+      "id": "02_pair",
+      "provider_total_cost_rub": "0.3389797576080427",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.440817625339546",
+      "generation_id": "rai-stt-1796326197-E6YmFiNspJfnnH5oVvCC",
+      "id": "03_calibration",
+      "provider_total_cost_rub": "0.4332607517622966",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.368847400794314",
+      "generation_id": "rai-stt-1796326209-7vIvH9QZntWejsTpcTLc",
+      "id": "04_curve",
+      "provider_total_cost_rub": "0.3656087406897786",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.350854844658006",
+      "generation_id": "rai-stt-1796326209-pfOJOiCthRnst5dRtMRB",
+      "id": "05_germany",
+      "provider_total_cost_rub": "0.3504949935352799",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.359851122726160",
+      "generation_id": "rai-stt-1796326213-dYigacnlT45ADqC9iXJJ",
+      "id": "06_term",
+      "provider_total_cost_rub": "0.3591314204807077",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.431821347271392",
+      "generation_id": "rai-stt-1796326225-VAWfpgiS9g73wrxvcUpE",
+      "id": "07_replication",
+      "provider_total_cost_rub": "0.4282228360441304",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.287880898180928",
+      "generation_id": "rai-stt-1796326222-rtn42XkvdVPIOUu6o2Tp",
+      "id": "08_outro",
+      "provider_total_cost_rub": "0.2828429824627617",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "0.089962780681540",
+      "generation_id": "rai-stt-1796326152-cA4QTRfEdB2tzHRMuEe1",
+      "id": "sample",
+      "provider_total_cost_rub": "0.08564456720882607",
+      "stage": "asr",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "4.0504858576",
+      "generation_id": "rai-tts-1796326182-iFegRBeXxHAjdvU8rQJ2",
+      "id": "01_intro",
+      "provider_total_cost_rub": "4.0504858576",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "4.5513988208",
+      "generation_id": "rai-tts-1796326182-DYuLQMp674mpBq5Wja3M",
+      "id": "02_pair",
+      "provider_total_cost_rub": "4.5513988208",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "5.8986819632",
+      "generation_id": "rai-tts-1796326182-Ndp1XVM6LCDi82PbR81L",
+      "id": "03_calibration",
+      "provider_total_cost_rub": "5.8986819632",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "4.7932188720",
+      "generation_id": "rai-tts-1796326195-RP8blN3vhZrcq8ICyBCc",
+      "id": "04_curve",
+      "provider_total_cost_rub": "4.793218872000001",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "4.8450374544",
+      "generation_id": "rai-tts-1796326199-yQy9rzhPsgb9vfXNXfqY",
+      "id": "05_germany",
+      "provider_total_cost_rub": "4.845037454400001",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "4.7586731504",
+      "generation_id": "rai-tts-1796326200-q3pqdSWvFfn986rRZTlB",
+      "id": "06_term",
+      "provider_total_cost_rub": "4.7586731504",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "5.6395890512",
+      "generation_id": "rai-tts-1796326211-DH6nQssxjuAiQa9tIZN3",
+      "id": "07_replication",
+      "provider_total_cost_rub": "5.6395890512",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "4.1454865920",
+      "generation_id": "rai-tts-1796326212-qyxzCV3L75rFerUridmU",
+      "id": "08_outro",
+      "provider_total_cost_rub": "4.145486592",
+      "stage": "tts",
+      "status": "reconciled"
+    },
+    {
+      "catalog_estimate_rub": "1.2177366864",
+      "generation_id": "rai-tts-1796326148-JfLC875iOqJF8eAz6GHB",
+      "id": "sample",
+      "provider_total_cost_rub": "1.2177366864",
+      "stage": "tts",
+      "status": "reconciled"
+    }
+  ],
+  "reconciled_charge_rub": "42.82805718250003977",
+  "reconciled_count": 18,
+  "source": "https://routerai.ru/api/v1/generation"
+}

@@ -1,0 +1,2 @@
+# PCM stems are rebuilt from the chapter takes by speech_mix.py.
+/audio/*.wav

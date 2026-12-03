@@ -1,0 +1,71 @@
+{
+  "asr": {
+    "endpoints": [
+      {
+        "context_length": 0,
+        "countries": [
+          "us"
+        ],
+        "country": "us",
+        "max_completion_tokens": null,
+        "name": "AssemblyAI | assemblyai/universal-3-6-pro",
+        "preferred": false,
+        "pricing": {
+          "completion": 0.0,
+          "prompt": 0.008996278068154,
+          "seconds": 0.008996278068154
+        },
+        "pricing_units": {
+          "completion": "token",
+          "prompt": "token",
+          "seconds": "second"
+        },
+        "provider_name": "AssemblyAI",
+        "quantization": "unknown",
+        "status": 0,
+        "supported_parameters": [],
+        "tag": "assemblyai",
+        "variable_pricings": []
+      }
+    ],
+    "max_rub_per_unit": "0.008996278068154",
+    "model": "assemblyai/universal-3-6-pro",
+    "official_card": "https://routerai.ru/models/assemblyai/universal-3-6-pro",
+    "reviewed_epoch": 1796326181.8423185,
+    "unit": "second"
+  },
+  "authorised_cap_rub": "300",
+  "tts": {
+    "endpoints": [
+      {
+        "context_length": 0,
+        "countries": [
+          "gb"
+        ],
+        "country": "gb",
+        "max_completion_tokens": null,
+        "name": "ElevenLabs | elevenlabs/eleven-v4",
+        "preferred": false,
+        "pricing": {
+          "completion": 0.0,
+          "prompt": 0.0086364304
+        },
+        "pricing_units": {
+          "completion": "token",
+          "prompt": "token"
+        },
+        "provider_name": "ElevenLabs",
+        "quantization": "unknown",
+        "status": 0,
+        "supported_parameters": [],
+        "tag": "elevenlabs",
+        "variable_pricings": []
+      }
+    ],
+    "max_rub_per_unit": "0.0086364304",
+    "model": "elevenlabs/eleven-v4",
+    "official_card": "https://routerai.ru/models/elevenlabs/eleven-v4",
+    "reviewed_epoch": 1796326181.5066738,
+    "unit": "character"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "provider": "OpenAI ImageGen",
+  "purpose": "Художественные метафоры. Числовые значения выводит отдельный слой по таблицам исследования.",
+  "assets": [
+    {
+      "file": "assets/art-intro.png",
+      "sha256": "f214636fd50951172011acbdb22098af102f0b751b92954e205a5634c1c22275",
+      "prompt": "Original cinematic editorial illustration for a Russian mathematical science documentary. 16:9 landscape 1920x1080, finely crafted analogue scientific instrument photography meets sophisticated archival paper sculpture. Almost-black midnight navy shadow, warm ivory paper, selective luminous oxidised teal and amber. Dramatic grazing light, finely tactile microtexture, no type, no letters, no words, no digits, no logos, no watermarks, no borders, no graphs. Leave the left 48 percent nearly empty, deep dark indigo negative space for live typography, keep all main objects in right half. No human, no stock photo look. A miniature cabinet of index cards photographed with a 70mm macro cinema lens: several rich ivory cards rise from brass drawer dividers in a directional fan at different depths, one small amber circular aperture punches through a deep teal card. Very few objects, dramatic clarity and sense of mystery, dusty blue-grey field. Close, bold, memorable silhouette. Title metaphor: unanswered credit history."
+    },
+    {
+      "file": "assets/art-term.png",
+      "sha256": "16693fd4f7fd610a97c1459fc479ccb097f4050c58b4152868b7c0f49bc32792",
+      "prompt": "Original cinematic editorial illustration for a Russian mathematical science documentary. 16:9 landscape 1920x1080, finely crafted analogue scientific instrument photography meets sophisticated archival paper sculpture. Almost-black midnight navy shadow, warm ivory paper, selective luminous oxidised teal and amber. Dramatic grazing light, finely tactile microtexture, no type, no letters, no words, no digits, no logos, no watermarks, no borders, no graphs. Leave the left 48 percent nearly empty, deep dark indigo negative space for live typography, keep all main objects in right half. No human, no stock photo look. An elaborate museum-quality paper palimpsest on a midnight worktable. A pair of translucent overlapping loan contract sheets mounted in an elegant brass bookbinding frame on right, a clockwork date-stamp and a vivid vermilion correction strip replace one segment on the top sheet; perforations of two calendar-like edge scales deliberately no text or numbers, engraved hairline marks. Strong light from right reveals a previously hidden lower layer; dimensional and unmistakably about a document altered with time."
+    },
+    {
+      "file": "assets/art-outro.png",
+      "sha256": "8b9d1e43ef80e1d57cb40fc29953f9ef43224023c117e4b194b7f05ea968e5aa",
+      "prompt": "Original cinematic editorial illustration for a Russian mathematical science documentary. 16:9 landscape 1920x1080, finely crafted analogue scientific instrument photography meets sophisticated archival paper sculpture. Almost-black midnight navy shadow, warm ivory paper, selective luminous oxidised teal and amber. Dramatic grazing light, finely tactile microtexture, no type, no letters, no words, no digits, no logos, no watermarks, no borders, no graphs. Leave the left 48 percent nearly empty, deep dark indigo negative space for live typography, keep all main objects in right half. No human, no stock photo look. A precision balance in a quiet dark observatory made of beautifully worn brass with two glass pans hung from fine teal wires. A few luminous amber and teal grains in each pan, needle upright, very subtle soft-edged grain trails suspended in air, physically plausible. Small light on the fulcrum, deep navy field. Sculptural, cover photograph quality, calm final image about weighing uncertain evidence."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "projected_upper_rub_before_sample": "49.911",
+  "rounding": "reserve each TTS character and up to 120 seconds per ASR chapter",
+  "script_sha256": "b48f21f5b7515e14481653e45be688e15453dbe3e7783d5c36620f0b8d00d4f7"
+}

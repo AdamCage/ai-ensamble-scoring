@@ -1,0 +1,31 @@
+{
+  "booked_upper_rub": "0.490",
+  "catalog_estimate_rub": "0.440817625339546",
+  "epoch": 1796326197.3350513,
+  "generation_id": "rai-stt-1796326197-E6YmFiNspJfnnH5oVvCC",
+  "id": "03_calibration",
+  "media_type": "application/json",
+  "provider_usage": {
+    "cost": 0.4332607517622966,
+    "seconds": 48.16
+  },
+  "request": {
+    "input_audio": {
+      "format": "mp3",
+      "sha256": "ed66f42b7f86a5355aff0df42939a9c0c0ecc9f6ff90d61851642f67a3593d89"
+    },
+    "language": "ru",
+    "model": "assemblyai/universal-3-6-pro",
+    "response_format": "verbose_json",
+    "timestamp_granularities": [
+      "word"
+    ]
+  },
+  "request_id": null,
+  "request_sha256": "799aa34cf92e8d9c6d341527555f3756c21f8801893b7edad8611a7975503bfe",
+  "response_sha256": "d398bb601f0271e03744cc2a322269e9b3e7c821143e9ee153c383b514473d17",
+  "stage": "asr",
+  "state": "saved",
+  "status": 200,
+  "units": 49
+}

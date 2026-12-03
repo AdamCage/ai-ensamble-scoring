@@ -1,0 +1,195 @@
+{
+  "sources": [
+    {
+      "id": "study",
+      "path": "public/cold-start/REPORT.md",
+      "locator": "Что измеряли, Метод, Где локальная история начинает менять результат, Временной и отраслевой перенос в США",
+      "status": "verified"
+    },
+    {
+      "id": "tw_scores",
+      "path": "public/cold-start/learning/metrics.csv",
+      "locator": "(n, model, metric): (0, foundation, log_loss), (100, platt, log_loss); roc_auc estimate/lo/hi для foundation, logistic и lightgbm на сетке меток",
+      "status": "verified"
+    },
+    {
+      "id": "tw_band",
+      "path": "public/cold-start/learning/crossover.csv",
+      "locator": "model=lightgbm, n=25,50,100,250,500,1000; delta_auc_vs_fm, band_lo, band_hi",
+      "status": "verified"
+    },
+    {
+      "id": "tw_protocol",
+      "path": "public/cold-start/learning/protocol.md",
+      "locator": "План локальной адаптации, размеры префиксов, общая тестовая когорта и правило оценки неопределённости",
+      "status": "verified"
+    },
+    {
+      "id": "de_scores",
+      "path": "public/cold-start/external/paired_deltas.csv",
+      "locator": "feature_set=common; comparison=tabicl - lr; budget=25,600",
+      "status": "verified"
+    },
+    {
+      "id": "de_cohort",
+      "path": "public/cold-start/external/README.md",
+      "locator": "Протокол набора, доля плохих исходов и три экономических признака",
+      "status": "verified"
+    },
+    {
+      "id": "us_audit",
+      "path": "public/cold-start/oot/audit/README.md",
+      "locator": "Аудит даты признаков SBA 7(a), удаление срока, основания хронологической оговорки, контекст seed 8113",
+      "status": "verified"
+    },
+    {
+      "id": "us_rows",
+      "path": "public/cold-start/oot/audit/metrics.csv",
+      "locator": "run in (tabicl_full,tabicl_no_term); test_n, test_events, auc",
+      "status": "verified"
+    },
+    {
+      "id": "us_pair",
+      "path": "public/cold-start/oot/audit/paired_deltas.csv",
+      "locator": "left=tabicl_no_term, right=tabicl_full",
+      "status": "verified"
+    },
+    {
+      "id": "rep_design",
+      "path": "public/cold-start/replication/protocol.md",
+      "locator": "Тест 2020–2022, горизонт 36 месяцев, поля при выдаче и правила формирования новых ключей",
+      "status": "verified"
+    },
+    {
+      "id": "rep_auc",
+      "path": "public/cold-start/replication/metrics.csv",
+      "locator": "domain=source, view=restricted, model in (tabicl,lightgbm,lr); auc",
+      "status": "verified"
+    },
+    {
+      "id": "rep_diff",
+      "path": "public/cold-start/replication/paired.csv",
+      "locator": "contrast=source_restricted_tabicl_minus_lightgbm; delta_auc,lo,hi,n,events",
+      "status": "verified"
+    },
+    {
+      "id": "rep_freeze",
+      "path": "public/cold-start/replication/governance/README.md",
+      "locator": "Preregistration, blind prediction freeze and linked evidence; each stage links native events and receipts",
+      "status": "verified"
+    },
+    {
+      "id": "tw_platt_pair",
+      "path": "public/cold-start/learning/paired.csv",
+      "locator": "n=100, first=platt, second=foundation, metric=log_loss; estimate, lo, hi",
+      "status": "verified"
+    },
+    {
+      "id": "tw_platt_slope",
+      "path": "public/cold-start/learning/coefficients.csv",
+      "locator": "n=100, model=platt; все 20 значений slope положительны",
+      "status": "verified"
+    },
+    {
+      "id": "de_curve",
+      "path": "public/cold-start/external/curve.csv",
+      "locator": "feature_set=common, модели lr и tabicl на 25–600 метках; исходное правило rule; auc, lo, hi",
+      "status": "verified"
+    }
+  ],
+  "claims": [
+    {
+      "id": "cold",
+      "kind": "explanation",
+      "statement": "Исход формируется после момента прогноза. Пока таких локально наблюдавшихся исходов мало, предварительно обученная модель и обучение на местной истории используют разную информацию.",
+      "limitations": "Тайваньская цель относится к действующим картам одного эмитента и следующему месяцу.",
+      "sources": [
+        "study",
+        "tw_protocol"
+      ]
+    },
+    {
+      "id": "pairs",
+      "kind": "explanation",
+      "statement": "ROC-AUC равен доле правильно упорядоченных разноисходных пар с половинным весом равных баллов. Для случайного порядка математическое ожидание равно 0,5.",
+      "limitations": "Для этой формулировки больший балл обозначает больший риск и в данных представлены оба исхода. Карты в схеме иллюстративны.",
+      "sources": [
+        "study",
+        "tw_scores"
+      ]
+    },
+    {
+      "id": "scale",
+      "kind": "empirical",
+      "statement": "На 100 местных метках логистическая калибровка фиксированного прогноза T-Decision снизила средний тестовый log loss с 0,784 до 0,545 при сохранении порядка.",
+      "limitations": "Среднее по 20 обучающим историям на 1 000 общих ранее исследованных тестовых картах. Монотонность требует положительного наклона.",
+      "sources": [
+        "tw_scores",
+        "tw_platt_pair",
+        "tw_platt_slope",
+        "tw_protocol",
+        "study"
+      ]
+    },
+    {
+      "id": "curve",
+      "kind": "empirical",
+      "statement": "LightGBM уступает фиксированной T-Decision на 25 метках и опережает в среднем при 100. Совместная полоса разности выше 0 впервые при 250 и выше +0,02 при 500.",
+      "limitations": "Вывод привязан к шести точкам сетки, одному эмитенту и одной оценочной когорте. Интервал в точке 100 содержит ноль.",
+      "sources": [
+        "tw_band",
+        "tw_scores",
+        "tw_protocol",
+        "study"
+      ]
+    },
+    {
+      "id": "de",
+      "kind": "empirical",
+      "statement": "На трёх общих признаках TabICLv2 уступает логистической регрессии при 25 метках и опережает её при 600 примерно на 0,026 ROC-AUC.",
+      "limitations": "400 выданных кредитов для оценки, из них 120 с нарушением договора. Исходный дизайн обогащён такими кредитами. Горизонт не указан.",
+      "sources": [
+        "de_scores",
+        "de_curve",
+        "de_cohort",
+        "study"
+      ]
+    },
+    {
+      "id": "term",
+      "kind": "empirical",
+      "statement": "При исключении срока AUC TabICLv2 в разведочном сравнении меняется с 0,914 на 0,726. Использованы 1 000 производственных кредитов с 13 списаниями и 3 000 более поздних розничных с 66 списаниями.",
+      "limitations": "Абляция выполнена после открытия этого теста. Возможность изменения срока установлена правилами SBA, история значения конкретной строки неизвестна.",
+      "sources": [
+        "us_rows",
+        "us_pair",
+        "us_audit"
+      ]
+    },
+    {
+      "id": "rep",
+      "kind": "empirical",
+      "statement": "На новой временной выборке 7 000 кредитов при 93 списаниях разность TabICLv2 минус LightGBM равна +0,0186 ROC-AUC [0,0039; 0,0340]. Логистическая регрессия выше обеих.",
+      "limitations": "Пять историй производства и четыре поля одобрения. Горизонт 36 месяцев с первой выдачи. Новизна заёмщика определена по ключу из нормализованного названия и штата.",
+      "sources": [
+        "rep_auc",
+        "rep_diff",
+        "rep_freeze",
+        "rep_design"
+      ]
+    },
+    {
+      "id": "limits",
+      "kind": "interpretation",
+      "statement": "Общего числа меток для смены метода эти три эксперимента не устанавливают. При интерпретации существенны событие, число событий, историческая доступность признаков и модель сравнения.",
+      "limitations": "Три публичных ретроспективных источника с разными событиями и правилами отбора. Вывод не задаёт порога для нового банка.",
+      "sources": [
+        "study",
+        "tw_band",
+        "de_scores",
+        "us_audit",
+        "rep_diff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "mechanical_validation": "pass",
+  "scientific_judgment": "not_performed",
+  "source_hashes": {
+    "study": "a183e76209aba333de09b496905f4859a9e44e9e80595d5220016c939593d45b",
+    "tw_scores": "90024826b7a18fdca05a75266058c30c7730d3df02eba91f6b0b998892972d04",
+    "tw_band": "76eb693ea0d6f9d70a0ccfdaa6571900c22db8b65a6ae6abdf5fa79d995f71f5",
+    "tw_protocol": "7632954bb02d0e4f766acb8776bd14716f19c767fd8f941e8a50fe54d69edb23",
+    "de_scores": "ef04346ba0a7db3e7d780412079f176aef1ad4962218d3e60d41167c15c5f499",
+    "de_cohort": "69574eb67aaba65c2866b15a0ca9eeb96778f81b3d501ee56ee57fc6cd836a06",
+    "us_audit": "a2ce352fed042ad13a10dd92889bbf89a856cef092fa2a14b654d65cc1db163d",
+    "us_rows": "70f5eb25228d19f3cd95a403cb489f78f76cf5753c6b265e23c93d176f090d51",
+    "us_pair": "24f0e4567893aa98144eda5de351068e6fd9f448cb275f017433878d1db5c8d9",
+    "rep_design": "1a2d0a8fe848b53df4330aaaa8b74865f56e306675f827501a3498204c6d4c09",
+    "rep_auc": "8e5fe843f9774730f6eb4496199250cb6d64ffb7508b673bee2146d372bdc12a",
+    "rep_diff": "53d79ca0e05a155dcce5922692c132e26aeae9cb0dd700fd7f2ee291f576b75d",
+    "rep_freeze": "27e5b6f0933f23299b32a828ff25770673b4e977da0ed0fcbb3832e462b79f3e",
+    "tw_platt_pair": "002ca25510413fbd5e8a6cc2177c11a9c3c5ce610826a282ec3379a57ec632bc",
+    "tw_platt_slope": "29ed5ff1ae865412962bddf62fb312bde73571b597bc63c83625301b082e5bb6",
+    "de_curve": "9a61fe6872b5ca669541fddbb3b492376b410f0306862439903969f4cc932c51"
+  },
+  "claims": 8,
+  "scenes": 8
+}

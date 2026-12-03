@@ -1,0 +1,31 @@
+{
+  "booked_upper_rub": "0.390",
+  "catalog_estimate_rub": "0.350854844658006",
+  "epoch": 1796326209.3826425,
+  "generation_id": "rai-stt-1796326209-pfOJOiCthRnst5dRtMRB",
+  "id": "05_germany",
+  "media_type": "application/json",
+  "provider_usage": {
+    "cost": 0.3504949935352799,
+    "seconds": 38.96
+  },
+  "request": {
+    "input_audio": {
+      "format": "mp3",
+      "sha256": "f7c65eb4ce718fcf76fc155c38515f33d67f953b92329c5f8faf3af8c394a269"
+    },
+    "language": "ru",
+    "model": "assemblyai/universal-3-6-pro",
+    "response_format": "verbose_json",
+    "timestamp_granularities": [
+      "word"
+    ]
+  },
+  "request_id": null,
+  "request_sha256": "52d94fcfe18a6878d1c1dfee7881a446e82d8d05bbc8df821b863ea8da9cdc1c",
+  "response_sha256": "16c05f1c3bb9f290b87d6ce923a38468597480e2d28359fbf3922d5ae7d9bcaa",
+  "stage": "asr",
+  "state": "saved",
+  "status": 200,
+  "units": 39
+}

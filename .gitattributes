@@ -6,3 +6,4 @@ research/taiwan/ml_train.py -text
 research/taiwan/features.py -text
 research/taiwan_fresh/controls.py -text
 public/decision-atlas/study/predictions.csv -text
+video/cold-start/** -text

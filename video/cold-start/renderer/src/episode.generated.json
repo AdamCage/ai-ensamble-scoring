@@ -1,0 +1,55 @@
+{
+  "storyboard": false,
+  "fps": 30,
+  "duration": 9794,
+  "scenes": [
+    {
+      "id": "01_intro",
+      "from": 0,
+      "duration": 983,
+      "lead": 22
+    },
+    {
+      "id": "02_pair",
+      "from": 983,
+      "duration": 1168,
+      "lead": 22
+    },
+    {
+      "id": "03_calibration",
+      "from": 2151,
+      "duration": 1482,
+      "lead": 22
+    },
+    {
+      "id": "04_curve",
+      "from": 3633,
+      "duration": 1257,
+      "lead": 22
+    },
+    {
+      "id": "05_germany",
+      "from": 4890,
+      "duration": 1206,
+      "lead": 22
+    },
+    {
+      "id": "06_term",
+      "from": 6096,
+      "duration": 1235,
+      "lead": 22
+    },
+    {
+      "id": "07_replication",
+      "from": 7331,
+      "duration": 1465,
+      "lead": 22
+    },
+    {
+      "id": "08_outro",
+      "from": 8796,
+      "duration": 998,
+      "lead": 22
+    }
+  ]
+}

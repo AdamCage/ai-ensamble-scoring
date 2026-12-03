@@ -1,0 +1,41 @@
+{
+  "booked_upper_rub": 44.87,
+  "catalog_estimate_rub": {
+    "asr": 2.9597754844226656,
+    "tts": 39.900308448
+  },
+  "duration_sec": 326.46666666666664,
+  "encoded": {
+    "input_i": "-16.06",
+    "input_lra": "2.50",
+    "input_thresh": "-26.61",
+    "input_tp": "-1.31",
+    "normalization_type": "dynamic",
+    "output_i": "-15.99",
+    "output_lra": "2.50",
+    "output_thresh": "-26.52",
+    "output_tp": "-1.50",
+    "target_offset": "-0.01"
+  },
+  "files_sha256": {
+    "audio/mix.m4a": "b849e34ee1c0809f63b8635d7492741c4b46776ae3d4e916d2ff64d6577e8e6e",
+    "audio/music-and-sfx.wav": "8a5b8cad25ab5e614232b0d27b92b63c647fccfbfb0a2d4343e0fd399faed4f7",
+    "audio/narration.wav": "81a142c9f0da5abe5de587ad9610f984fb104fbb30b0cbe0908831a136647726",
+    "captions/ru.srt": "7f6570ac3376a6235033c36cc4add64c7a072b9c8ba6aa4e2ecd061735cda971",
+    "captions/ru.vtt": "a630e19f40c63117da96b77bde9c8f2531d4e12b50f7b227836542cc404ade64",
+    "timing.json": "40b0c8d6dc7960b07169d5b63ec91b7b28dd8d3e01b9b933e2ccb429ebffa4b3"
+  },
+  "first_pass": {
+    "input_i": "-21.26",
+    "input_lra": "2.70",
+    "input_thresh": "-31.81",
+    "input_tp": "-3.35",
+    "normalization_type": "dynamic",
+    "output_i": "-16.16",
+    "output_lra": "2.50",
+    "output_thresh": "-26.70",
+    "output_tp": "-1.50",
+    "target_offset": "0.16"
+  },
+  "full_decode": "passed"
+}
