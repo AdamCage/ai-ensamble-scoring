@@ -1,0 +1,41 @@
+{
+  "attention_backend": "torch_sdpa",
+  "batch_size": 1,
+  "cards_count": 256,
+  "checkpoints": {
+    "qwen": {
+      "repository": "Qwen/Qwen3.5-0.8B",
+      "revision": "2fc06364715b967f1860aea9cf38778875588b17",
+      "weight_file": "model.safetensors-00001-of-00001.safetensors",
+      "weight_sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+    },
+    "tdecision": {
+      "repository": "t-tech/T-Decision-1-0.8B",
+      "revision": "5dc30f6f882da2d23cbadf9c26169d7f1594e27b",
+      "weight_file": "model-00001-of-00001.safetensors",
+      "weight_sha256": "fa958d836d2621128ed466b6e18e933e6a04a4c3b7ca6dfa75d9b03f3ac81fa4"
+    }
+  },
+  "code_sha256": "baad66c673c17bfb79ac9057568d50cbdbabdcc4a25e330452f4d9f59c82388c",
+  "device": "NVIDIA GeForce RTX 4080 SUPER",
+  "dtype": "bfloat16",
+  "evaluation_code_sha256": "33f2666114106478ae152b8ec8204231c166d7022192530820db1f3f5aaade96",
+  "planned_tokens_sha256": "1f4defe5e16324126fb7bc8455da4d68985c2d227c93d4b20a8c5c32b190911e",
+  "prompt_source_sha256": {
+    "research/taiwan_decision/contract.py": "7658fb1d66d878d43914fa8a385ff0db2f2a380a15d4ae30e4eb9481e25cf895",
+    "research/taiwan_decision/local.py": "398f270fe7f09494dcbd976c8b49a18e9cd3312254d7704132660ef61db7cf76",
+    "research/taiwan_fresh/requests.py": "3218a73cb60277f8bf258ab80867404e4c2045e7a70a034fd6b7becfe3ae06ac"
+  },
+  "protocol_sha256": "24243c990da941ae754203a7a92c891f364e4406deb17dae28b5dd76f4453394",
+  "public_design_sha256": "3747ea244b0794004a3e3d91fbf5b7eacd4c5b3c469d4f6ea528775c66ac1e1d",
+  "schema_version": 1,
+  "selected_forms_sha256": "511486d5610210d4f32bafa80e56010bf4b39690be4c5257a2382ad65edbcad7",
+  "selection_id_sha256": "31b94cf007d96994ffc77941fb6f19ae46c949ea68e61ac82db0b9f75c255b1a",
+  "use_hub_kernels": false,
+  "versions": {
+    "accelerate": "1.16.0",
+    "tokenizers": "0.23.3",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.25.1"
+  }
+}

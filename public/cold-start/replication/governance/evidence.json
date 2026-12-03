@@ -1,0 +1,52 @@
+{
+  "checkpoint": "9efcd247a1a80f5332e725c3d521cdd0e44c46f9c3c02074b09db1dfc8f346fe",
+  "claim_id": "claim-90c27e2ea6e2422c",
+  "mechanical_gate": {
+    "basis_hash": "7a77b7125f4f94ce8f8799b752aec42e59322d6e01f1f22be4ced6ce87c6c8a6",
+    "checks_version": "0.1.0",
+    "claim": "claim-90c27e2ea6e2422c",
+    "failures": [],
+    "passed": true,
+    "scientific_validity": "not_assessed"
+  },
+  "primary": {
+    "delta_auc": 0.01855745534762132,
+    "events": 93,
+    "hi": 0.03395917707030592,
+    "lo": 0.003864110791850614,
+    "n": 7000
+  },
+  "protocol_id": "protocol-747cf829ad4c4a9e",
+  "reanalysis": {
+    "by_seed": {
+      "8113": 0.019101706076584235,
+      "8114": 0.056872333039101663,
+      "8115": 0.034960636785807075,
+      "8116": -0.008485236264908158,
+      "8117": -0.009662162898477544
+    },
+    "delta_auc": 0.018557455347621453,
+    "events": 93,
+    "n": 7000
+  },
+  "reanalysis_result_id": "result-efbcc835bc804737",
+  "reanalysis_run_id": "run-d6b4bedc745d4639",
+  "result_id": "result-0e5341c132984ee0",
+  "review_documents": {
+    "public/cold-start/replication/governance/review_snapshot.md": "6a3109cf9ea64e922945bfe709b71f053d4a1a800e5dcdb933344c910a9aac73"
+  },
+  "run_id": "run-480cec1d05e444cf",
+  "scientific_validity": "not_assessed",
+  "sha256": {
+    "public/cold-start/replication/freeze.json": "b861ccf15aabab558a8e80e7d4ab7f2959fe7e199b151295137acdd6b0f28721",
+    "public/cold-start/replication/metrics.csv": "8e5fe843f9774730f6eb4496199250cb6d64ffb7508b673bee2146d372bdc12a",
+    "public/cold-start/replication/outcomes.csv": "1d4da4a41c0d48751809bb373eebf96f0a893e98b22cb96ea1ec2009e88aeaaf",
+    "public/cold-start/replication/paired.csv": "53d79ca0e05a155dcce5922692c132e26aeae9cb0dd700fd7f2ee291f576b75d",
+    "public/cold-start/replication/predictions.csv.gz": "f84fbbf336c39b8b332ac120f7946cd17be0da719e757b599b10d6777a185d5f",
+    "public/cold-start/replication/release.json": "b1f787542964d34f5f88bf5ee9acb03cb553b9840228e1a051246e2c8585a3a0"
+  },
+  "upstream": {
+    "repository": "https://github.com/AdamCage/EpistemeOS",
+    "revision": "98bfdde732a2122796313b62c6d8ecbeb532a92d"
+  }
+}

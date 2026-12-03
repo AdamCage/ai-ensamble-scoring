@@ -1,0 +1,18 @@
+{
+  "checkpoint": "4bbe5274c78e7db6f1179f73a9db61211c5d75f1d2050fe608100ddc20564c9c",
+  "id_digest_encoding": "sorted unique IDs as canonical JSON UTF-8",
+  "protocol_id": "protocol-747cf829ad4c4a9e",
+  "sha256": {
+    "data/cold-start/replication_test_x.csv": "6f1e743cb299d004579723ea990e229cc493b305d2d1c647c60367202377e6a8",
+    "data/cold-start/sba_train.csv": "766663030f14c8320022143285945c6ca598319f16d76e5db2cb3a26df87965a",
+    "public/cold-start/replication/design.json": "6bf159c1ec3f36b896f05cce216489866ca88116c399434ef75ab1d470f1f980",
+    "public/cold-start/replication/protocol.md": "1a2d0a8fe848b53df4330aaaa8b74865f56e306675f827501a3498204c6d4c09",
+    "research/cold_start/replication.py": "3b4993baa313a936e3260dde00daab89fd315800acdc5859894751590e34d141"
+  },
+  "test_ids_sha256": "4357907ec0600dc92ad10fe211aa6e6572585a7b7abc48aa93704b591187d825",
+  "test_n": 7000,
+  "upstream": {
+    "repository": "https://github.com/AdamCage/EpistemeOS",
+    "revision": "98bfdde732a2122796313b62c6d8ecbeb532a92d"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "checkpoint": "9664563eab20054a8f5dae6b008b6e123398ed06d8c3d38b1ab70306e479a271",
+  "prediction_event": "data_exposure-8704e27d5d27424e",
+  "protocol_id": "protocol-747cf829ad4c4a9e",
+  "sha256": {
+    "public/cold-start/replication/freeze.json": "b861ccf15aabab558a8e80e7d4ab7f2959fe7e199b151295137acdd6b0f28721",
+    "public/cold-start/replication/predictions.csv.gz": "f84fbbf336c39b8b332ac120f7946cd17be0da719e757b599b10d6777a185d5f"
+  },
+  "upstream": {
+    "repository": "https://github.com/AdamCage/EpistemeOS",
+    "revision": "98bfdde732a2122796313b62c6d8ecbeb532a92d"
+  },
+  "uses_test_outcomes": false
+}

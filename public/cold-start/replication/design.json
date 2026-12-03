@@ -1,0 +1,44 @@
+{
+  "source_rows": 403644,
+  "retail_dated_issuances": 16738,
+  "unseen_key_with_name_state": 15329,
+  "unique_new_borrowers": 14013,
+  "n_selected": 7000,
+  "issuance_years": {
+    "2020": 1831,
+    "2021": 2833,
+    "2022": 2336
+  },
+  "sha256": {
+    "sba_7a_2010_2019.csv": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2",
+    "sba_7a_2020_present.csv": "b56194df6da2c22c318fcfc9f8f087152bc54e2be391c4cc70316514c37ef8e6",
+    "sba_train.csv": "766663030f14c8320022143285945c6ca598319f16d76e5db2cb3a26df87965a",
+    "replication_test_x.csv": "6f1e743cb299d004579723ea990e229cc493b305d2d1c647c60367202377e6a8"
+  },
+  "predictors": {
+    "restricted": [
+      [
+        "log_amount",
+        "guarantee_share",
+        "InitialInterestRate"
+      ],
+      [
+        "ProcessingMethod"
+      ]
+    ],
+    "full": [
+      [
+        "log_amount",
+        "guarantee_share",
+        "InitialInterestRate",
+        "TermInMonths"
+      ],
+      [
+        "FixedorVariableInterestInd",
+        "ProcessingMethod",
+        "RevolverStatus"
+      ]
+    ]
+  },
+  "test_outcome_columns_loaded": false
+}

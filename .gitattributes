@@ -1,0 +1,8 @@
+# Preserve the exact bytes bound by published research manifests on every checkout.
+public/cold-start/** -text
+research/cold_start/** -text
+research/episteme_credit/** -text
+research/taiwan/ml_train.py -text
+research/taiwan/features.py -text
+research/taiwan_fresh/controls.py -text
+public/decision-atlas/study/predictions.csv -text

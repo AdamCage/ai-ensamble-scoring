@@ -1,0 +1,34 @@
+{
+  "seed": 8113,
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "runs": [
+    {
+      "model": "lr",
+      "split": "source",
+      "training": 1000,
+      "events": 13,
+      "elapsed_seconds": 0.1
+    },
+    {
+      "model": "tabicl",
+      "split": "source",
+      "training": 1000,
+      "events": 13,
+      "elapsed_seconds": 3.79
+    },
+    {
+      "model": "lr",
+      "split": "target",
+      "training": 1000,
+      "events": 25,
+      "elapsed_seconds": 0.02
+    },
+    {
+      "model": "tabicl",
+      "split": "target",
+      "training": 1000,
+      "events": 25,
+      "elapsed_seconds": 2.62
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+split,term_bucket,ProcessingMethod,RevolverStatus,n,events,event_rate
+source,multiple_of_12,7a General,N,1321,0,0.0
+source,multiple_of_12,7a with EWCP,N,7,0,0.0
+source,multiple_of_12,7a with EWCP,Y,35,0,0.0
+source,multiple_of_12,Certified Lenders Program,N,123,0,0.0
+source,multiple_of_12,Community Advantage Initiative,N,33,0,0.0
+source,multiple_of_12,Community Express,N,202,3,0.01485148514851485
+source,multiple_of_12,Community Express,Y,12,0,0.0
+source,multiple_of_12,Contract CAPLine,Y,15,0,0.0
+source,multiple_of_12,Export Express,N,98,0,0.0
+source,multiple_of_12,Export Express,Y,29,0,0.0
+source,multiple_of_12,Export Import Harmonization  (EXIM),Y,1,0,0.0
+source,multiple_of_12,Gulf Opportunity Pilot Loan Program,N,29,0,0.0
+source,multiple_of_12,Gulf Opportunity Pilot Loan Program,Y,9,0,0.0
+source,multiple_of_12,International Trade Loans,N,63,0,0.0
+source,multiple_of_12,Patriot Express Loans,N,209,3,0.014354066985645933
+source,multiple_of_12,Patriot Express Loans,Y,58,0,0.0
+source,multiple_of_12,Preferred Lenders Program,N,2626,3,0.0011424219345011425
+source,multiple_of_12,Preferred Lenders with EWCP,N,8,0,0.0
+source,multiple_of_12,Preferred Lenders with EWCP,Y,11,0,0.0
+source,multiple_of_12,Rural Loan Initiative,N,169,0,0.0
+source,multiple_of_12,SBA Express Program,N,1653,1,0.0006049606775559589
+source,multiple_of_12,SBA Express Program,Y,2253,7,0.0031069684864624943
+source,multiple_of_12,Seasonal CAPLine,N,1,0,0.0
+source,multiple_of_12,Seasonal CAPLine,Y,7,0,0.0
+source,multiple_of_12,Small Asset Base Line of Credit (CAPLine),Y,1,0,0.0
+source,multiple_of_12,Small Loan Advantage Initiative,N,226,0,0.0
+source,multiple_of_12,Working Capital CAPLine,N,8,0,0.0
+source,multiple_of_12,Working Capital CAPLine,Y,80,0,0.0
+source,nonpositive_or_noninteger,7a General,N,2,0,0.0
+source,nonpositive_or_noninteger,Patriot Express Loans,N,1,0,0.0
+source,nonpositive_or_noninteger,Preferred Lenders Program,N,1,0,0.0
+source,nonpositive_or_noninteger,SBA Express Program,N,1,0,0.0
+source,off_cycle,7a General,N,340,11,0.03235294117647059
+source,off_cycle,7a with EWCP,N,10,0,0.0
+source,off_cycle,7a with EWCP,Y,13,0,0.0
+source,off_cycle,Certified Lenders Program,N,24,1,0.041666666666666664
+source,off_cycle,Community Advantage Initiative,N,9,1,0.1111111111111111
+source,off_cycle,Community Express,N,66,19,0.2878787878787879
+source,off_cycle,Community Express,Y,5,1,0.2
+source,off_cycle,Contract CAPLine,Y,11,0,0.0
+source,off_cycle,Export Express,N,34,6,0.17647058823529413
+source,off_cycle,Export Express,Y,6,0,0.0
+source,off_cycle,Gulf Opportunity Pilot Loan Program,N,11,0,0.0
+source,off_cycle,Gulf Opportunity Pilot Loan Program,Y,4,1,0.25
+source,off_cycle,International Trade Loans,N,22,2,0.09090909090909091
+source,off_cycle,Patriot Express Loans,N,67,6,0.08955223880597014
+source,off_cycle,Patriot Express Loans,Y,10,0,0.0
+source,off_cycle,Preferred Lenders Program,N,648,8,0.012345679012345678
+source,off_cycle,Preferred Lenders with EWCP,N,5,0,0.0
+source,off_cycle,Preferred Lenders with EWCP,Y,3,0,0.0
+source,off_cycle,Rural Loan Initiative,N,32,0,0.0
+source,off_cycle,SBA Express Program,N,457,22,0.04814004376367615
+source,off_cycle,SBA Express Program,Y,354,38,0.10734463276836158
+source,off_cycle,Seasonal CAPLine,N,2,0,0.0
+source,off_cycle,Seasonal CAPLine,Y,1,0,0.0
+source,off_cycle,Small Asset Base Line of Credit (CAPLine),Y,1,0,0.0
+source,off_cycle,Small Loan Advantage Initiative,N,58,3,0.05172413793103448
+source,off_cycle,Working Capital CAPLine,N,4,0,0.0
+source,off_cycle,Working Capital CAPLine,Y,22,1,0.045454545454545456
+source_context,multiple_of_12,7a General,N,120,0,0.0
+source_context,multiple_of_12,7a with EWCP,N,1,0,0.0
+source_context,multiple_of_12,7a with EWCP,Y,6,0,0.0
+source_context,multiple_of_12,Certified Lenders Program,N,11,0,0.0
+source_context,multiple_of_12,Community Advantage Initiative,N,3,0,0.0
+source_context,multiple_of_12,Community Express,N,16,1,0.0625
+source_context,multiple_of_12,Export Express,N,15,0,0.0
+source_context,multiple_of_12,Export Express,Y,1,0,0.0
+source_context,multiple_of_12,Gulf Opportunity Pilot Loan Program,N,3,0,0.0
+source_context,multiple_of_12,International Trade Loans,N,9,0,0.0
+source_context,multiple_of_12,Patriot Express Loans,N,15,0,0.0
+source_context,multiple_of_12,Patriot Express Loans,Y,4,0,0.0
+source_context,multiple_of_12,Preferred Lenders Program,N,245,0,0.0
+source_context,multiple_of_12,Preferred Lenders with EWCP,N,1,0,0.0
+source_context,multiple_of_12,Rural Loan Initiative,N,14,0,0.0
+source_context,multiple_of_12,SBA Express Program,N,134,0,0.0
+source_context,multiple_of_12,SBA Express Program,Y,181,0,0.0
+source_context,multiple_of_12,Seasonal CAPLine,Y,1,0,0.0
+source_context,multiple_of_12,Small Loan Advantage Initiative,N,23,0,0.0
+source_context,multiple_of_12,Working Capital CAPLine,N,1,0,0.0
+source_context,multiple_of_12,Working Capital CAPLine,Y,3,0,0.0
+source_context,off_cycle,7a General,N,29,0,0.0
+source_context,off_cycle,7a with EWCP,Y,4,0,0.0
+source_context,off_cycle,Certified Lenders Program,N,1,0,0.0
+source_context,off_cycle,Community Advantage Initiative,N,2,0,0.0
+source_context,off_cycle,Community Express,N,5,1,0.2
+source_context,off_cycle,Contract CAPLine,Y,2,0,0.0
+source_context,off_cycle,Export Express,N,2,1,0.5
+source_context,off_cycle,Gulf Opportunity Pilot Loan Program,N,2,0,0.0
+source_context,off_cycle,Gulf Opportunity Pilot Loan Program,Y,1,0,0.0
+source_context,off_cycle,Patriot Express Loans,N,6,0,0.0
+source_context,off_cycle,Patriot Express Loans,Y,1,0,0.0
+source_context,off_cycle,Preferred Lenders Program,N,65,1,0.015384615384615385
+source_context,off_cycle,Rural Loan Initiative,N,3,0,0.0
+source_context,off_cycle,SBA Express Program,N,31,6,0.1935483870967742
+source_context,off_cycle,SBA Express Program,Y,33,3,0.09090909090909091
+source_context,off_cycle,Seasonal CAPLine,Y,1,0,0.0
+source_context,off_cycle,Small Loan Advantage Initiative,N,4,0,0.0
+source_context,off_cycle,Working Capital CAPLine,Y,1,0,0.0
+target,multiple_of_12,7a General,N,1995,3,0.0015037593984962407
+target,multiple_of_12,7a General,Y,1,0,0.0
+target,multiple_of_12,7a with EWCP,N,1,0,0.0
+target,multiple_of_12,7a with EWCP,Y,2,0,0.0
+target,multiple_of_12,Certified Lenders Program,N,133,0,0.0
+target,multiple_of_12,Community Advantage Initiative,N,40,0,0.0
+target,multiple_of_12,Community Express,N,460,10,0.021739130434782608
+target,multiple_of_12,Community Express,Y,34,0,0.0
+target,multiple_of_12,Contract CAPLine,Y,4,0,0.0
+target,multiple_of_12,Dealer Floor Plan Loans,N,2,0,0.0
+target,multiple_of_12,Dealer Floor Plan Loans,Y,65,0,0.0
+target,multiple_of_12,Export Express,N,62,0,0.0
+target,multiple_of_12,Export Express,Y,11,0,0.0
+target,multiple_of_12,Gulf Opportunity Pilot Loan Program,N,94,0,0.0
+target,multiple_of_12,Gulf Opportunity Pilot Loan Program,Y,28,0,0.0
+target,multiple_of_12,International Trade Loans,N,11,0,0.0
+target,multiple_of_12,Patriot Express Loans,N,400,6,0.015
+target,multiple_of_12,Patriot Express Loans,Y,86,1,0.011627906976744186
+target,multiple_of_12,Preferred Lenders Program,N,5864,2,0.00034106412005457026
+target,multiple_of_12,Preferred Lenders with EWCP,N,1,0,0.0
+target,multiple_of_12,Rural Loan Initiative,N,298,1,0.003355704697986577
+target,multiple_of_12,SBA Express Program,N,3000,4,0.0013333333333333333
+target,multiple_of_12,SBA Express Program,Y,3980,10,0.002512562814070352
+target,multiple_of_12,Seasonal CAPLine,Y,4,0,0.0
+target,multiple_of_12,Small Asset Base Line of Credit (CAPLine),Y,1,0,0.0
+target,multiple_of_12,Small Loan Advantage Initiative,N,473,0,0.0
+target,multiple_of_12,Working Capital CAPLine,N,1,0,0.0
+target,multiple_of_12,Working Capital CAPLine,Y,35,0,0.0
+target,nonpositive_or_noninteger,Community Express,N,1,0,0.0
+target,nonpositive_or_noninteger,Preferred Lenders Program,N,2,0,0.0
+target,nonpositive_or_noninteger,SBA Express Program,N,4,0,0.0
+target,nonpositive_or_noninteger,SBA Express Program,Y,4,0,0.0
+target,off_cycle,7a General,N,485,27,0.05567010309278351
+target,off_cycle,7a with EWCP,N,1,0,0.0
+target,off_cycle,Builders CAPLine,N,1,0,0.0
+target,off_cycle,Certified Lenders Program,N,26,1,0.038461538461538464
+target,off_cycle,Community Advantage Initiative,N,20,5,0.25
+target,off_cycle,Community Express,N,177,74,0.4180790960451977
+target,off_cycle,Community Express,Y,11,3,0.2727272727272727
+target,off_cycle,Contract CAPLine,Y,3,0,0.0
+target,off_cycle,Export Express,N,25,5,0.2
+target,off_cycle,Export Express,Y,5,1,0.2
+target,off_cycle,Gulf Opportunity Pilot Loan Program,N,39,5,0.1282051282051282
+target,off_cycle,Gulf Opportunity Pilot Loan Program,Y,11,2,0.18181818181818182
+target,off_cycle,International Trade Loans,N,1,0,0.0
+target,off_cycle,Patriot Express Loans,N,155,37,0.23870967741935484
+target,off_cycle,Patriot Express Loans,Y,23,5,0.21739130434782608
+target,off_cycle,Preferred Lenders Program,N,1135,32,0.028193832599118944
+target,off_cycle,Rural Loan Initiative,N,98,7,0.07142857142857142
+target,off_cycle,SBA Express Program,N,988,84,0.08502024291497975
+target,off_cycle,SBA Express Program,Y,682,107,0.15689149560117302
+target,off_cycle,Seasonal CAPLine,Y,1,0,0.0
+target,off_cycle,Small Loan Advantage Initiative,N,156,15,0.09615384615384616
+target,off_cycle,Working Capital CAPLine,Y,6,0,0.0
+test,multiple_of_12,7a General,N,176,1,0.005681818181818182
+test,multiple_of_12,7a General,Y,1,0,0.0
+test,multiple_of_12,Certified Lenders Program,N,3,0,0.0
+test,multiple_of_12,Community Advantage Initiative,N,40,1,0.025
+test,multiple_of_12,International Trade Loans,N,5,0,0.0
+test,multiple_of_12,Preferred Lenders Program,N,1168,1,0.0008561643835616438
+test,multiple_of_12,SBA Express Program,N,329,0,0.0
+test,multiple_of_12,SBA Express Program,Y,640,3,0.0046875
+test,multiple_of_12,Small Loan Advantage Initiative,N,9,0,0.0
+test,multiple_of_12,Working Capital CAPLine,Y,4,0,0.0
+test,off_cycle,7a General,N,50,0,0.0
+test,off_cycle,Community Advantage Initiative,N,28,4,0.14285714285714285
+test,off_cycle,International Trade Loans,N,5,0,0.0
+test,off_cycle,Preferred Lenders Program,N,289,21,0.0726643598615917
+test,off_cycle,SBA Express Program,N,120,7,0.058333333333333334
+test,off_cycle,SBA Express Program,Y,124,27,0.21774193548387097
+test,off_cycle,Seasonal CAPLine,N,1,0,0.0
+test,off_cycle,Seasonal CAPLine,Y,1,0,0.0
+test,off_cycle,Small Loan Advantage Initiative,N,3,1,0.3333333333333333
+test,off_cycle,Working Capital CAPLine,Y,4,0,0.0

@@ -1,0 +1,18 @@
+{
+  "status": "exploratory_reuse",
+  "test_rows": 1000,
+  "test_events": 246,
+  "bootstrap_draws": 2000,
+  "bootstrap_seed": 20261223,
+  "sha256": {
+    "public/cold-start/learning/outcomes.csv": "36b511a35098d142c75736a59fa5802b5a027d1a1c6e6be55b79763d6367cffa",
+    "public/cold-start/learning/predictions.csv.gz": "cdbc9f20bcf8b054c60308dca43d6fc7fbfed2a8cfdc8597ea7ed60db3f71ff0",
+    "public/cold-start/learning/fit_manifest.json": "cae237b0e24cd647b85288f4ce85290e9655c4f8b79cd4fd5eccf7d5448e9d9e",
+    "public/cold-start/learning/protocol.md": "7632954bb02d0e4f766acb8776bd14716f19c767fd8f941e8a50fe54d69edb23",
+    "public/cold-start/learning/metrics.csv": "90024826b7a18fdca05a75266058c30c7730d3df02eba91f6b0b998892972d04",
+    "public/cold-start/learning/paired.csv": "002ca25510413fbd5e8a6cc2177c11a9c3c5ce610826a282ec3379a57ec632bc",
+    "public/cold-start/learning/metrics_by_seed.csv": "71a8a25b5e6dc5bd1b3103da81b205975da30988214081cea9436ed7f5aeb2f4",
+    "public/cold-start/learning/learning_curves.png": "dd326361a98ee0c35f3c6eaf5aa9be7e026b8acfabae4e6da5464fe78cdecf20",
+    "public/cold-start/learning/paired_curves.png": "87a89395094e9d0f42e5dadb29f2781ef8c603b19d4c3b59820fa196c9b1b6b6"
+  }
+}

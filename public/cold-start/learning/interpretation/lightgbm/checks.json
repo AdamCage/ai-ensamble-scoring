@@ -1,0 +1,24 @@
+{
+  "model": "lightgbm",
+  "n": 1000,
+  "events": 246,
+  "max_probability_reconstruction_error": 4.163336342344337e-16,
+  "beeswarm_xlim": [
+    -1.0221155732577547,
+    1.0221155732577547
+  ],
+  "decision_xlim": [
+    -3.6867911834024256,
+    2.215859363694969
+  ],
+  "decision_coverage": {
+    "0": {
+      "class_n": 754,
+      "plot_n": 48
+    },
+    "1": {
+      "class_n": 246,
+      "plot_n": 48
+    }
+  }
+}

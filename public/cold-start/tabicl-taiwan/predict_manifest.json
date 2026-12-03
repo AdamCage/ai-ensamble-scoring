@@ -1,0 +1,29 @@
+{
+  "versions": {
+    "python": "3.13.1",
+    "tabicl": "2.1.1",
+    "torch": "2.11.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1"
+  },
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "source_hashes": {
+    "public/cold-start/learning/calibration.csv": "f98b55e2df6c961ceacd38a833cf45fecdc89b8f5bf53f06fcf24c8a7ae567d5",
+    "public/cold-start/learning/design.csv.gz": "3747ea244b0794004a3e3d91fbf5b7eacd4c5b3c469d4f6ea528775c66ac1e1d",
+    "public/cold-start/learning/splits.csv.gz": "70b6c6c6768d9db57dc60a60a4e88b6534300a1f98f451b46ee4e94de6bc640c",
+    "public/cold-start/learning/fit_manifest.json": "cae237b0e24cd647b85288f4ce85290e9655c4f8b79cd4fd5eccf7d5448e9d9e",
+    "public/cold-start/learning/predictions.csv.gz": "cdbc9f20bcf8b054c60308dca43d6fc7fbfed2a8cfdc8597ea7ed60db3f71ff0",
+    "public/cold-start/tabicl-taiwan/PROTOCOL.md": "d81095e9bdf5f0673a3a74f329643193a7e159ca23e932c4f6014e77b49995b5",
+    "research/cold_start/external_tabicl_taiwan.py": "ae2afc40238aa39f93d38e394b0c79830c69d1015a11cb74a480f2f9aeb06c85",
+    "research/cold_start/learning.py": "5d36b45033f89352700cdfbd41b8f553a55477d18b1643036b6ab6c4769de4d6",
+    "research/cold_start/external_german.py": "2749ede53c86eba098251d5d9d0325a0f30eb63ca2adfbc1676c0c179a4c781d",
+    "research/taiwan/ml_train.py": "088c770b79978a7edff325f648dcae7a277b4c11d72a912dd8355101a600e799",
+    "research/taiwan/features.py": "569c50d7591c6d1a60f054784e409102889f77904f7263c08c2d28851179bf0c",
+    "research/taiwan_fresh/controls.py": "43b33eb19d77232ae54a3eb4a983e1c1dcd0f79f881b7ae1086ec893fc5af251"
+  },
+  "score_hashes": {
+    "predictions.csv.gz": "ea70c16df817fe62f99aa1dd85a06ff285b84898db865d486c84dea6e803df9d",
+    "runs.csv": "92258b4803e648e5e6b787de73856e2ace409c224e8f9bdce387243f616a5de0"
+  }
+}

@@ -1,0 +1,11 @@
+split,term_bucket,n,events,event_rate
+source,multiple_of_12,9287,17,0.0018305157747388822
+source,nonpositive_or_noninteger,5,0,0.0
+source,off_cycle,2219,120,0.054078413699864804
+source_context,multiple_of_12,807,1,0.0012391573729863693
+source_context,off_cycle,193,12,0.06217616580310881
+target,multiple_of_12,17086,37,0.0021655156268289826
+target,nonpositive_or_noninteger,11,0,0.0
+target,off_cycle,4049,410,0.10125957026426279
+test,multiple_of_12,2375,6,0.0025263157894736842
+test,off_cycle,625,60,0.096

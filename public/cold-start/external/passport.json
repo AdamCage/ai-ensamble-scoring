@@ -1,0 +1,8 @@
+{
+  "archive_sha256": "0b40d40eb7321693d559e247a556f88a6cc8df8489c3cb2ae084db7592584551",
+  "data_sha256": "5f363343f356ca38a0236baab849e472846399b2176ccc5bd686483dd8a7562f",
+  "rules_seed": 739,
+  "n_full": 1000,
+  "exact_predictor_duplicate_rows": 0,
+  "n_distinct_predictor_groups": 1000
+}

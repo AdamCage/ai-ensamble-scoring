@@ -10,6 +10,8 @@ private_*
 *.log
 *.lock
 *.zip
+!public/cold-start/episteme/store.zip
+!public/cold-start/replication/governance/*.zip
 *.reply.json
 *.receipt.json
 *.reservation.json

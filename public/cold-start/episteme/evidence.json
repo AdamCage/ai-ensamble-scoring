@@ -1,0 +1,134 @@
+{
+  "checkpoint": "5f2958571c54efb5fbacc56740066c019e36872d0ac4a1e4ea10cd2d5a92a3ae",
+  "claim": {
+    "inference_mode": "exploratory",
+    "limitations": [
+      "The underlying split and outcomes were previously opened. This is an exploratory reconstruction.",
+      "Evidence refers to saved probabilities on the selected cohort. Model inference and training are not rerun.",
+      "The two execution programs use the same rows; this is a same-data reanalysis, not external replication.",
+      "The published contrast is a point estimate. This pack does not infer a population effect or a confidence interval."
+    ],
+    "outcome": "inconclusive",
+    "scientific_validity": "not_assessed",
+    "statement": "On the previously opened cohort of 1000 cards, prior_linear minus logistic has paired log loss difference 0.003201100329 nats and ROC-AUC difference -0.003811649522."
+  },
+  "domain_pack": {
+    "code_sha256": "b8baf84285f33f552eb89ea886c710b64baef2af4c914fbed55cd590b439fe04",
+    "execution_profile": "trusted_local_python_v1",
+    "id": "credit_scoring_v1",
+    "version": "1"
+  },
+  "events": {
+    "batch_plan": {
+      "id": "batch_plan-1d36d4d222ce4390",
+      "sha256": "300a3e759b0026e4de2f499d2f0c0012983d14f9bc7898264fec8f85e1fa574e"
+    },
+    "batch_settlement": {
+      "id": "batch_settlement-776ee0c38d064beb",
+      "sha256": "49b408a59ad8aec2c2aeff14fe18ad0dfd63b2e1d19ffc09e66a130d871cc85b"
+    },
+    "claim": {
+      "id": "claim-e84389128d4247c3",
+      "sha256": "da0bcbb9d41184c501583376a6b6d97f28bebea30a16999fb3243dbb3bd11bea"
+    },
+    "pack_analysis": {
+      "id": "pack_analysis-328cdf7d57dd4bff",
+      "sha256": "cca51bc13dc793af0d3f10d603950a9a94738a7d9fec83046ab6175c1ee21b64"
+    },
+    "pack_binding": {
+      "id": "pack_binding-89e2870e71dd4c95",
+      "sha256": "04ab415c1df680346a5ff6fcdaab835ef0bd876a7d9ae019f7c52d270344a3ef"
+    },
+    "protocol": {
+      "id": "protocol-ac2b414d36f548a0",
+      "sha256": "9d430eb6a86ddea70f7d1874ed28fb290689ca0fca1f027f5a7976493bd4e32b"
+    },
+    "review_assignment": {
+      "id": "review_assignment-572bdebc86864f38",
+      "sha256": "22c3e82fc88ef4050ec21426aa8da64b2a6a5edc2e10d571b80d970a31fa3cfc"
+    }
+  },
+  "execution": {
+    "profile": "trusted_local_python_v1",
+    "reanalysis_mode": "same_data_reanalysis",
+    "runs": [
+      {
+        "id": "run-b7e0b7ceaf9140c8",
+        "implementation_sha256": "4045ef66ac4c34daeb70fd153793c2378cc11cbdd3c7ac13e61c3d866d5baccf",
+        "mode": "primary",
+        "sha256": "976df4096d182ca2d47f091f1e59533e8f95b10189b2bb3e9c8370f92dd7fcb2",
+        "status": "completed"
+      },
+      {
+        "id": "run-07d7ec2665d44fb9",
+        "implementation_sha256": "6c904837557f4bc3e297104f79b66a9dcf7ad0162a0efffa05d303ba26b25c0f",
+        "mode": "independent_reanalysis",
+        "sha256": "9e1eefc332bb69a5caea9231eae505660dc04a71c1defacebfa1a45977643a6c",
+        "status": "completed"
+      }
+    ]
+  },
+  "metrics": {
+    "baseline_log_loss": 0.4506196792637321,
+    "baseline_roc_auc": 0.7897931897090854,
+    "candidate_log_loss": 0.45382077959224937,
+    "candidate_roc_auc": 0.7859815401867547,
+    "delta_log_loss": 0.003201100328517281,
+    "delta_roc_auc": -0.0038116495223307068,
+    "positives": 246,
+    "rows": 1000
+  },
+  "paired_input_sha256": "20e1b7fa157dd33aa2e92d64b0266583a0718597a756de15fcfcff327d923507",
+  "receipt_count": 11,
+  "schema_version": 1,
+  "source": {
+    "baseline": "logistic",
+    "candidate": "prior_linear",
+    "cohort": {
+      "n": 1000,
+      "seed": 0
+    },
+    "outcomes_sha256": "36b511a35098d142c75736a59fa5802b5a027d1a1c6e6be55b79763d6367cffa",
+    "predictions_sha256": "cdbc9f20bcf8b054c60308dca43d6fc7fbfed2a8cfdc8597ea7ed60db3f71ff0"
+  },
+  "upstream": {
+    "repository": "https://github.com/AdamCage/EpistemeOS",
+    "revision": "98bfdde732a2122796313b62c6d8ecbeb532a92d"
+  },
+  "verification": {
+    "analyses": [
+      {
+        "analysis": "pack_analysis-328cdf7d57dd4bff",
+        "batch": "batch_plan-1d36d4d222ce4390",
+        "checks": "matched",
+        "claim": "claim-e84389128d4247c3",
+        "pack_code_digest": "b8baf84285f33f552eb89ea886c710b64baef2af4c914fbed55cd590b439fe04",
+        "pack_id": "credit_scoring_v1",
+        "pack_version": "1",
+        "pin": "matched",
+        "recomputations": "matched",
+        "report": "matched",
+        "statistical_report": "matched"
+      }
+    ],
+    "bindings": [
+      {
+        "binding": "pack_binding-89e2870e71dd4c95",
+        "catalog": "matched",
+        "execution_plan": "matched",
+        "pack_code_digest": "b8baf84285f33f552eb89ea886c710b64baef2af4c914fbed55cd590b439fe04",
+        "pack_id": "credit_scoring_v1",
+        "pack_version": "1",
+        "pin": "matched",
+        "protocol": "protocol-ac2b414d36f548a0",
+        "protocol_draft": "matched",
+        "validate_protocol": "matched"
+      }
+    ],
+    "meaning": "read-only re-execution of pinned pack hooks; equal bytes, not correct statistics",
+    "revision": 27,
+    "scientific_validity": "not_assessed",
+    "snapshot_hash": "22c3e82fc88ef4050ec21426aa8da64b2a6a5edc2e10d571b80d970a31fa3cfc",
+    "status": "matched"
+  }
+}

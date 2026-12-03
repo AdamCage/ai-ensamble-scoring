@@ -1,0 +1,23 @@
+{
+  "recorded": "post-evaluation environment inventory",
+  "python": "3.13.1",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "lightgbm": "4.7.0",
+    "scikit-learn": "1.9.1",
+    "tabicl": "2.1.1",
+    "torch": "2.11.0",
+    "einops": "0.8.2",
+    "threadpoolctl": "3.8.0"
+  },
+  "sha256": {
+    "research/cold_start/replication.py": "3b4993baa313a936e3260dde00daab89fd315800acdc5859894751590e34d141",
+    "research/cold_start/oot.py": "9f9af896a133fc35037a613755d425c4e86c7e1567da38f0912ffb300952093c",
+    "public/replay.py": "fcdbfac396b0cc549ffa6d0184bbf29e01f150a62da14d3e24783f46a90e9eb0",
+    "research/cold_start/external_german.py": "2749ede53c86eba098251d5d9d0325a0f30eb63ca2adfbc1676c0c179a4c781d"
+  },
+  "checkpoint": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0"
+}

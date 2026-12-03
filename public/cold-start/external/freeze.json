@@ -1,0 +1,17 @@
+{
+  "code": "2749ede53c86eba098251d5d9d0325a0f30eb63ca2adfbc1676c0c179a4c781d",
+  "protocol": "3d2125a254b7c051486b73edfe6a0394c7d889743b862abe69cb584a674e478e",
+  "passport.json": "0412c023f3e402d0f1320a24322f11fa72d07929c8ee220f5b361dad97d715c5",
+  "environment.json": "f115fad9313a31ac4d2e0264608016ccf50f6eb123c9e15942347ebce4be75a9",
+  "split.csv": "e1fe446d374626daf34f1a4f8472b5e45ac9a0c092718bbfba1d59471811ebe4",
+  "development.csv": "d48d7321f2f246a32f45cf52a8e577f78c8e614da95ae326b8531ea1bc64db3c",
+  "holdout_inputs.csv": "83951753657e0aa579bae2e58a1ebc5c5a02f6059d7d5d17b66467153eea65fa",
+  "holdout_outcomes.csv": "cb3a75f29d4a0344c1a2319a94362cd2cc6c1411d659b8ba2f93d982b7ab84b3",
+  "contexts.csv.gz": "d28cbae1f8d63a236d9e8782d86e5a4b1c6355ae237b00614a65c6305da750e8",
+  "predictions.csv.gz": "5bd7bbe39f40b5ce30018e939c5db509d72aafd1128d81d68ff5a00dc4151b84",
+  "coverage": {
+    "finite_fraction": 1.0,
+    "n_ids": 400,
+    "n_prediction_runs": 205
+  }
+}

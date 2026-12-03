@@ -1,0 +1,21 @@
+{
+  "source_rows": 545751,
+  "eligible_dates_and_sector": 57189,
+  "with_borrower_key": 57186,
+  "distinct_borrower_keys": 49539,
+  "invalid_event_dates_by_split": {
+    "source": 0,
+    "target": 1,
+    "test": 0
+  },
+  "train_counts": {
+    "target": 21146,
+    "source": 11511
+  },
+  "eligible_oot": 16881,
+  "selected_oot": 3000,
+  "source_sha256": "39aa32b71fb5dbb4bfb178c9b3d597c92bb6903622027c2f8360d13e57d0abb2",
+  "sba_train.csv": "766663030f14c8320022143285945c6ca598319f16d76e5db2cb3a26df87965a",
+  "sba_test_x.csv": "d83c671bba9f39e451cd6f9758523ba0c82351fca515c2d0ebe4ab5101ff3afb",
+  "sba_test_y.csv": "940c4af727ee15d5aa97a6663669229b56e8dd4321376f5eee51ae4042cad648"
+}

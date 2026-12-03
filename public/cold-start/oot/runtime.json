@@ -1,0 +1,10 @@
+{
+  "code_sha256": "9f9af896a133fc35037a613755d425c4e86c7e1567da38f0912ffb300952093c",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "scipy": "1.18.1"
+  },
+  "source_training_ids_sha256": "94205b9e16d6d94626e5b81201ee946de630e45243c28f42e1e1a4f0b9aec652"
+}

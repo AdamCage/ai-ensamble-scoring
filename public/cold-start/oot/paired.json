@@ -1,0 +1,12 @@
+{
+  "n_test": 3000,
+  "events": 66,
+  "local_labels": 1000,
+  "contrast": "local minus source ROC-AUC",
+  "delta": 0.004462828695957488,
+  "interval": [
+    -0.01912351980115417,
+    0.026778215256897248
+  ],
+  "bootstrap_replicates": 2000
+}

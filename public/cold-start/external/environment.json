@@ -1,0 +1,14 @@
+{
+  "python": "3.13.1",
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.9.1",
+  "torch": "2.11.0",
+  "tabicl": "2.1.1",
+  "einops": "0.8.2",
+  "seaborn": "0.13.2",
+  "matplotlib": "3.10.8",
+  "plotly": "6.6.0"
+}

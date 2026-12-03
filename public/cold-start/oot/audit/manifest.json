@@ -1,0 +1,56 @@
+{
+  "scope": "post-hoc audit of released SBA FY2010\u201319 cohort",
+  "features": {
+    "full": [
+      "log_amount",
+      "guarantee_share",
+      "InitialInterestRate",
+      "TermInMonths",
+      "FixedorVariableInterestInd",
+      "ProcessingMethod",
+      "RevolverStatus"
+    ],
+    "no_term": [
+      "log_amount",
+      "guarantee_share",
+      "InitialInterestRate",
+      "FixedorVariableInterestInd",
+      "ProcessingMethod",
+      "RevolverStatus"
+    ],
+    "no_term_revolver": [
+      "log_amount",
+      "guarantee_share",
+      "InitialInterestRate",
+      "FixedorVariableInterestInd",
+      "ProcessingMethod"
+    ],
+    "initial_four": [
+      "log_amount",
+      "guarantee_share",
+      "InitialInterestRate",
+      "ProcessingMethod"
+    ]
+  },
+  "source_n": 1000,
+  "source_events": 13,
+  "seed": 8113,
+  "source_id_order_sha256": "ccf2abf0c7b4a946a8118e40518634532924a3b3a13d7f29050eaef59ba92043",
+  "inputs": {
+    "sba_train.csv": "766663030f14c8320022143285945c6ca598319f16d76e5db2cb3a26df87965a",
+    "sba_test_x.csv": "d83c671bba9f39e451cd6f9758523ba0c82351fca515c2d0ebe4ab5101ff3afb",
+    "sba_test_y.csv": "940c4af727ee15d5aa97a6663669229b56e8dd4321376f5eee51ae4042cad648"
+  },
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "code_sha256": "915992fbba71498e1b8d76b5b6a43f1b165cc49496f6ff1eed7fa616841d2dcf",
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 8115,
+  "versions": {
+    "lightgbm": "4.7.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "tabicl": "2.1.1",
+    "torch": "2.11.0"
+  }
+}

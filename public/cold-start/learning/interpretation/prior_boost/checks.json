@@ -1,0 +1,24 @@
+{
+  "model": "prior_boost",
+  "n": 1000,
+  "events": 246,
+  "max_probability_reconstruction_error": 3.3306690738754696e-16,
+  "beeswarm_xlim": [
+    -2.8991417529876955,
+    2.8991417529876955
+  ],
+  "decision_xlim": [
+    -3.9302985036115756,
+    3.119935218572505
+  ],
+  "decision_coverage": {
+    "0": {
+      "class_n": 754,
+      "plot_n": 48
+    },
+    "1": {
+      "class_n": 246,
+      "plot_n": 48
+    }
+  }
+}

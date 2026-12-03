@@ -1,0 +1,37 @@
+{
+  "probability_repeats": {
+    "all_cards": 1000,
+    "complete_four": 871,
+    "events": 190,
+    "avg_single_brier": 0.14700894718714125,
+    "mean_prediction_brier": 0.14275694374282435,
+    "within_card_variance": 0.004252003444316877,
+    "variance_ci": [
+      0.0035576770235361647,
+      0.005000047910088976
+    ],
+    "avg_pair_residual_pearson": 0.9612797962705981
+  },
+  "models": [
+    "tdecision",
+    "deepseek",
+    "drex",
+    "liquid",
+    "bison"
+  ],
+  "dispersion": {
+    "cal_complete": 935,
+    "test_complete": 938,
+    "cal_q75_cutoff": 0.10133648841660693,
+    "high_n": 230,
+    "lower_n": 708,
+    "high_brier": 0.16034017569244113,
+    "lower_brier": 0.18198611662203346,
+    "delta_high_minus_lower": -0.021645940929592322,
+    "delta_ci": [
+      -0.047392121077104984,
+      0.007057063624940771
+    ],
+    "spearman_dispersion_vs_squared_error": 0.216401753331328
+  }
+}
